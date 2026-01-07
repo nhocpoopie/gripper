@@ -1,0 +1,1091 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="gripper">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="0.0696502367734146 -0.200893512538868 -0.03711281490315"
+        rpy="0 0 0" />
+      <mass
+        value="9.51282461066678" />
+      <inertia
+        ixx="0.101777369494003"
+        ixy="-2.17009155766482E-17"
+        ixz="-9.34572049866444E-19"
+        iyy="0.066764511471082"
+        iyz="0.000283974031449323"
+        izz="0.1623129017019" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gripper/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gripper/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="link_sr_1">
+    <inertial>
+      <origin
+        xyz="0.0799564068952901 -0.000600873257769989 3.98640678014872E-06"
+        rpy="0 0 0" />
+      <mass
+        value="0.0643607669234624" />
+      <inertia
+        ixx="5.49621318602379E-06"
+        ixy="1.86801410772688E-06"
+        ixz="1.46200904812274E-08"
+        iyy="0.000253730139301421"
+        iyz="-2.36741953672005E-10"
+        izz="0.000258151622538778" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gripper/meshes/link_sr_1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gripper/meshes/link_sr_1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_1"
+    type="revolute">
+    <origin
+      xyz="0.199650236773281 -0.311810517053716 0.00496090663858993"
+      rpy="1.5707963267949 0 1.5707963267949" />
+    <parent
+      link="base_link" />
+    <child
+      link="link_sr_1" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="0.3"
+      upper="1.5"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="link_sr_2">
+    <inertial>
+      <origin
+        xyz="0.0217188261026077 0.0770269131301986 0.00499768924624425"
+        rpy="0 0 0" />
+      <mass
+        value="0.0658939395406417" />
+      <inertia
+        ixx="0.000237148832326249"
+        ixy="-6.52658024331709E-05"
+        ixz="-2.45324645336228E-09"
+        iyy="2.40818746493977E-05"
+        iyz="-8.65541756796971E-09"
+        izz="0.000260133287431893" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gripper/meshes/link_sr_2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gripper/meshes/link_sr_2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_sr_2"
+    type="revolute">
+    <origin
+      xyz="0.159995476768478 -0.00120308506994246 0.00500000000013406"
+      rpy="0 0 1.5707963267949" />
+    <parent
+      link="link_sr_1" />
+    <child
+      link="link_sr_2" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="0.3"
+      upper="1.5"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="top-Link">
+    <inertial>
+      <origin
+        xyz="0.0146239201275148 -0.103999999999999 -0.145000000000001"
+        rpy="0 0 0" />
+      <mass
+        value="0.838112370202977" />
+      <inertia
+        ixx="0.00964178140261255"
+        ixy="6.90598622005902E-18"
+        ixz="-2.6532621958486E-18"
+        iyy="0.00485224285006628"
+        iyz="-1.96483850494416E-17"
+        izz="0.00485224285006628" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gripper/meshes/top-Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gripper/meshes/top-Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="join_top_link"
+    type="revolute">
+    <origin
+      xyz="0.0434211139298024 0.153995476768296 0.0100000000000016"
+      rpy="0 0 0" />
+    <parent
+      link="link_sr_2" />
+    <child
+      link="top-Link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="0"
+      upper="0.3"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="link_2">
+    <inertial>
+      <origin
+        xyz="5.13478148889135E-16 5.55111512312578E-17 0.0301090649002852"
+        rpy="0 0 0" />
+      <mass
+        value="0.28679331350207" />
+      <inertia
+        ixx="0.000370153513426026"
+        ixy="-2.61191730549556E-06"
+        ixz="-7.44939094924911E-20"
+        iyy="0.000298129123193851"
+        iyz="-5.7126739513587E-20"
+        izz="0.000270987787715891" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gripper/meshes/link_2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gripper/meshes/link_2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_2"
+    type="revolute">
+    <origin
+      xyz="0.0210000000000003 -0.103999999999999 -0.145000000000002"
+      rpy="0 -1.5707963267949 0" />
+    <parent
+      link="top-Link" />
+    <child
+      link="link_2" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-3.14"
+      upper="3.14"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="link_3">
+    <inertial>
+      <origin
+        xyz="-0.0824498482877747 -0.0219716817693774 5.91193760612896E-14"
+        rpy="0 0 0" />
+      <mass
+        value="0.497898478741613" />
+      <inertia
+        ixx="0.000615483404046444"
+        ixy="-0.000815243310169917"
+        ixz="-5.50533860720393E-19"
+        iyy="0.00345747475278179"
+        iyz="-1.24239760003549E-19"
+        izz="0.00345495603922672" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gripper/meshes/link_3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gripper/meshes/link_3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_3"
+    type="revolute">
+    <origin
+      xyz="0 0 0.0500000000002545"
+      rpy="-1.5707963267949 0 1.53459537071517" />
+    <parent
+      link="link_2" />
+    <child
+      link="link_3" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-1.57"
+      upper="1.57"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="link_4">
+    <inertial>
+      <origin
+        xyz="-0.0564232426528717 0.0282621248239661 1.37944834721626E-08"
+        rpy="0 0 0" />
+      <mass
+        value="0.42728735614489" />
+      <inertia
+        ixx="0.000478660680908954"
+        ixy="0.00063735182205587"
+        ixz="-1.78248156191705E-09"
+        iyy="0.00143184469634632"
+        iyz="2.82355226875399E-10"
+        izz="0.00172280722616759" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gripper/meshes/link_4.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gripper/meshes/link_4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_4"
+    type="revolute">
+    <origin
+      xyz="-0.193320163923756 -0.051517003483399 0"
+      rpy="0 0 0" />
+    <parent
+      link="link_3" />
+    <child
+      link="link_4" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-1.57"
+      upper="1.57"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="link_5">
+    <inertial>
+      <origin
+        xyz="-0.0221795995265784 0.000462324932545818 8.52432874287601E-09"
+        rpy="0 0 0" />
+      <mass
+        value="0.0592833619297061" />
+      <inertia
+        ixx="1.25630112624443E-05"
+        ixy="3.96213670808194E-07"
+        ixz="5.67017423059981E-11"
+        iyy="3.15601672024269E-05"
+        iyz="1.89467133326467E-10"
+        izz="3.31374068278571E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gripper/meshes/link_5.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gripper/meshes/link_5.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_5"
+    type="revolute">
+    <origin
+      xyz="-0.134116022361645 0.0671780659581301 0"
+      rpy="0 0 0" />
+    <parent
+      link="link_4" />
+    <child
+      link="link_5" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-1.57"
+      upper="1.57"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="gripper1">
+    <inertial>
+      <origin
+        xyz="-0.0206837117749085 0.000431162886186512 0.0124578664675755"
+        rpy="0 0 0" />
+      <mass
+        value="0.00889698927943616" />
+      <inertia
+        ixx="3.20473081791911E-07"
+        ixy="1.86150932937898E-08"
+        ixz="-1.37286235568602E-07"
+        iyy="1.21308682065817E-06"
+        iyz="2.86180401810759E-09"
+        izz="1.23386874903297E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gripper/meshes/gripper1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gripper/meshes/gripper1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="gripper1"
+    type="prismatic">
+    <origin
+      xyz="-0.048053 0.0010017 0"
+      rpy="0 0 0" />
+    <parent
+      link="link_5" />
+    <child
+      link="gripper1" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="gripper2">
+    <inertial>
+      <origin
+        xyz="-0.0206837117749084 0.000431162886186512 -0.00906670862686228"
+        rpy="0 0 0" />
+      <mass
+        value="0.00889698927943615" />
+      <inertia
+        ixx="3.2047308179191E-07"
+        ixy="1.86150932937898E-08"
+        ixz="1.37286235568601E-07"
+        iyy="1.21308682065816E-06"
+        iyz="-2.86180401810751E-09"
+        izz="1.23386874903296E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gripper/meshes/gripper2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gripper/meshes/gripper2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="gripper2"
+    type="prismatic">
+    <origin
+      xyz="-0.048053 0.0010017 0"
+      rpy="0 0 0" />
+    <parent
+      link="link_5" />
+    <child
+      link="gripper2" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="link_sr_12">
+    <inertial>
+      <origin
+        xyz="0.0799564068949737 -0.000600873257689242 3.98640682848506E-06"
+        rpy="0 0 0" />
+      <mass
+        value="0.0643607669234623" />
+      <inertia
+        ixx="5.49621318602351E-06"
+        ixy="1.86801410770918E-06"
+        ixz="1.46200904811756E-08"
+        iyy="0.00025373013930142"
+        iyz="-2.36741953669339E-10"
+        izz="0.000258151622538777" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gripper/meshes/link_sr_12.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gripper/meshes/link_sr_12.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_sr_2"
+    type="revolute">
+    <origin
+      xyz="0.17965 -0.071811 0.0049609"
+      rpy="1.5708 0 -3.1416" />
+    <parent
+      link="base_link" />
+    <child
+      link="link_sr_12" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="0.3"
+      upper="1.5"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="link_sr_22">
+    <inertial>
+      <origin
+        xyz="-0.077026913130199 0.0217188261026191 0.00499768924624353"
+        rpy="0 0 0" />
+      <mass
+        value="0.0658939395406417" />
+      <inertia
+        ixx="2.4081874649398E-05"
+        ixy="6.52658024331712E-05"
+        ixz="8.65541756798596E-09"
+        iyy="0.000237148832326249"
+        iyz="-2.45324645336657E-09"
+        izz="0.000260133287431893" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gripper/meshes/link_sr_22.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gripper/meshes/link_sr_22.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_sr_22"
+    type="revolute">
+    <origin
+      xyz="0.159995476768162 -0.00120308506994276 0.00500000000018262"
+      rpy="0 0 0" />
+    <parent
+      link="link_sr_12" />
+    <child
+      link="link_sr_22" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="0.3"
+      upper="1.5"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="link_sr_13">
+    <inertial>
+      <origin
+        xyz="0.0799564068949276 -0.000600873257599596 3.98640651275844E-06"
+        rpy="0 0 0" />
+      <mass
+        value="0.0643607669234624" />
+      <inertia
+        ixx="5.49621318602571E-06"
+        ixy="1.86801410785451E-06"
+        ixz="1.46200904812293E-08"
+        iyy="0.000253730139301418"
+        iyz="-2.36741953678549E-10"
+        izz="0.000258151622538778" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gripper/meshes/link_sr_13.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gripper/meshes/link_sr_13.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_sr_13"
+    type="revolute">
+    <origin
+      xyz="-0.06035 -0.091811 0.0049609"
+      rpy="1.5708 0 -1.5708" />
+    <parent
+      link="base_link" />
+    <child
+      link="link_sr_13" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="0.3"
+      upper="1.5"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="link_sr_23">
+    <inertial>
+      <origin
+        xyz="0.0217188261026316 0.0770269131301995 0.00499768924624472"
+        rpy="0 0 0" />
+      <mass
+        value="0.0658939395406417" />
+      <inertia
+        ixx="0.000237148832326251"
+        ixy="-6.52658024331677E-05"
+        ixz="-2.4532464527015E-09"
+        iyy="2.40818746493958E-05"
+        iyz="-8.65541756557964E-09"
+        izz="0.000260133287431893" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gripper/meshes/link_sr_23.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gripper/meshes/link_sr_23.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_sr_23"
+    type="revolute">
+    <origin
+      xyz="0.159995476768113 -0.00120308506994024 0.00499999999986424"
+      rpy="0 0 1.5707963267949" />
+    <parent
+      link="link_sr_13" />
+    <child
+      link="link_sr_23" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="0.3"
+      upper="1.5"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="link_sr_14">
+    <inertial>
+      <origin
+        xyz="0.0799564068952417 -0.000600873257591491 3.98640646309678E-06"
+        rpy="0 0 0" />
+      <mass
+        value="0.0643607669234624" />
+      <inertia
+        ixx="5.49621318602354E-06"
+        ixy="1.86801410771027E-06"
+        ixz="1.46200904810959E-08"
+        iyy="0.000253730139301421"
+        iyz="-2.36741953669183E-10"
+        izz="0.000258151622538778" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gripper/meshes/link_sr_14.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gripper/meshes/link_sr_14.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_sr_14"
+    type="revolute">
+    <origin
+      xyz="-0.04035 -0.33181 0.0049609"
+      rpy="1.5708 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="link_sr_14" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="0.3"
+      upper="1.5"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="link_sr_24">
+    <inertial>
+      <origin
+        xyz="-0.0770269131302004 0.0217188261026238 0.00499768924624416"
+        rpy="0 0 0" />
+      <mass
+        value="0.0658939395406417" />
+      <inertia
+        ixx="2.40818746493956E-05"
+        ixy="6.52658024331674E-05"
+        ixz="8.65541756797148E-09"
+        iyy="0.000237148832326252"
+        iyz="-2.45324645336181E-09"
+        izz="0.000260133287431893" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gripper/meshes/link_sr_24.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gripper/meshes/link_sr_24.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_sr_24"
+    type="revolute">
+    <origin
+      xyz="0.159995476768429 -0.00120308506993999 0.00499999999981704"
+      rpy="0 0 0" />
+    <parent
+      link="link_sr_14" />
+    <child
+      link="link_sr_24" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="0.3"
+      upper="1.5"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="wheel_R">
+    <inertial>
+      <origin
+        xyz="1.38777878078145E-17 0 -0.01"
+        rpy="0 0 0" />
+      <mass
+        value="0.11437626123491" />
+      <inertia
+        ixx="5.09054247575145E-05"
+        ixy="2.42358241348908E-39"
+        ixz="7.00213903063554E-22"
+        iyy="5.09054247575145E-05"
+        iyz="-6.93090973642687E-38"
+        izz="9.44863018974849E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gripper/meshes/wheel_R.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gripper/meshes/wheel_R.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_wheel_R"
+    type="continuous">
+    <origin
+      xyz="0.23965 -0.076811 -0.072039"
+      rpy="0 -1.5708 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="wheel_R" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="wheel_L">
+    <inertial>
+      <origin
+        xyz="1.38777878078145E-17 0 -0.01"
+        rpy="0 0 0" />
+      <mass
+        value="0.11437626123491" />
+      <inertia
+        ixx="5.09054247575145E-05"
+        ixy="-6.58048288768485E-39"
+        ixz="7.00213903063556E-22"
+        iyy="5.09054247575145E-05"
+        iyz="3.68440128700381E-22"
+        izz="9.44863018974848E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gripper/meshes/wheel_L.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gripper/meshes/wheel_L.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_wheel_L"
+    type="continuous">
+    <origin
+      xyz="-0.10035 -0.076811 -0.072039"
+      rpy="3.1416 -1.5708 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="wheel_L" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="wheel_3">
+    <inertial>
+      <origin
+        xyz="0.00535529451526945 -0.00959719061933267 -0.0183850418434972"
+        rpy="0 0 0" />
+      <mass
+        value="0.0148691138664606" />
+      <inertia
+        ixx="1.85225265986853E-06"
+        ixy="-6.50987765151499E-08"
+        ixz="8.79303633736403E-08"
+        iyy="1.92647950136669E-06"
+        iyz="-1.49926904318232E-07"
+        izz="1.46986955450137E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gripper/meshes/wheel_3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://gripper/meshes/wheel_3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_wheel_3"
+    type="continuous">
+    <origin
+      xyz="0.0696502367734144 -0.38401461080553 -0.0725390933614096"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="wheel_3" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+</robot>
